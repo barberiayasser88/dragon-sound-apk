@@ -66,8 +66,10 @@ dependencies {
 
     // Firebase Cloud Messaging
     implementation platform('com.google.firebase:firebase-bom:35.2.0')
-    implementation 'com.google.firebase:firebase-messaging'
-    implementation 'androidx.datastore:datastore-preferences-android:1.1.1'
+    implementation('com.google.firebase:firebase-messaging') {
+        exclude group: 'androidx.datastore', module: 'datastore-preferences-jvm'
+    }
+    implementation 'androidx.datastore:datastore-preferences-android:1.1.7'
 
     // Testing
     testImplementation 'junit:junit:4.13.2'
