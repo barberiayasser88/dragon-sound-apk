@@ -1,0 +1,21 @@
+<vector xmlns:android="http://android.com"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    
+    <!-- Fondo Circular Rojo Puro -->
+    <path
+        android:pathData="M 50,50 m -45,0 a 45,45 0 1,1 90,0 a 45,45 0 1,1 -90,0"
+        android:fillColor="#FF0000"/>
+        
+    <!-- Silueta del Dragón Chino (Estilo Minimalista) -->
+    <path
+        android:pathData="M50,20 C40,20 32,28 35,38 C36,42 40,44 44,42 C48,40 46,32 52,32 C56,32 58,36 56,40 C52,48 30,42 25,55 C20,68 35,80 50,80 C65,80 80,68 75,55 C70,42 48,48 44,40 C42,36 44,32 48,32 C54,32 52,40 56,42 C60,44 64,42 65,38 C68,28 60,20 50,20 Z"
+        android:fillColor="#000000"/>
+        
+    <!-- Detalles de las Alas / Fuego del Dragón -->
+    <path
+        android:pathData="M42,50 Q50,40 58,50 Q50,58 42,50 Z M30,55 Q50,45 70,55 Q50,68 30,55 Z"
+        android:fillColor="#FFFFFF"/>
+</vector>
